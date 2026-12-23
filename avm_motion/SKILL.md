@@ -1,15 +1,15 @@
 ---
 name: avm-motion
-description: Produce presenter-led motion-graphics videos from the user's own talking-avatar video. Remove its background, retain the original avatar and dialogue, and compose Lemo-generated visuals and synchronized text in the remaining scene area. No generated narration or music. Activate only when the user explicitly requests AVM or this method.
+description: Produce presenter-led motion-graphics videos from the user's own talking-avatar video. Remove its background, retain the original avatar and dialogue, and compose Lemo-generated visuals and synchronized text in the remaining scene area. No generated narration or music. Activate only when the user explicitly requests Avm or this method.
 ---
 
-# مهارت AVM — Avatar Video Motion
+# مهارت Avm — Avatar Video Motion
 
 ## نام و انتخاب روش
 
-**AVM** مخفف **Avatar Video Motion** است: موشن‌گرافی بر پایهٔ ویدیوی آواتارِ خود کاربر.
+**Avm** مخفف **Avatar Video Motion** است: موشن‌گرافی بر پایهٔ ویدیوی آواتارِ خود کاربر.
 
-این روش مستقل از روش اصلی، لِمو، Shorts و SVM است. فقط وقتی کاربر صریحاً «AVM»، «روش AVM»، یا «موشن‌گرافی با ویدیوی من/آواتار من» را انتخاب می‌کند فعالش کن. دستور تازه و مشخص کاربر بر تنظیمات پروژه‌های قبلی مقدم است. اندازه، مدت، پالت رنگ، متن یا قانون یک روش دیگر را خودکار به AVM منتقل نکن.
+این روش مستقل از روش اصلی، لِمو، Shorts و Svm است. فقط وقتی کاربر صریحاً «Avm»، «روش Avm»، یا «موشن‌گرافی با ویدیوی من/آواتار من» را انتخاب می‌کند فعالش کن. دستور تازه و مشخص کاربر بر تنظیمات پروژه‌های قبلی مقدم است. اندازه، مدت، پالت رنگ، متن یا قانون یک روش دیگر را خودکار به Avm منتقل نکن.
 
 ## تعریف و قواعد غیرقابل‌تغییر
 
@@ -38,7 +38,7 @@ description: Produce presenter-led motion-graphics videos from the user's own ta
 4. **ساخت صحنهٔ لِمو:** پس‌زمینه و تصویرسازی‌ها را برای مفهوم دیالوگ بساز. حرکت‌ها و ظاهر/ورود تصویر و واژه باید به همان بخش گفتار متصل باشند. آواتار را در جای خوانا و ثابت نگه‌دار؛ ترکیب‌بندی را براساس قاب واقعی ویدیوی کاربر انتخاب کن، نه جای ثابت فرضی.
 5. **متن همگام:** فقط واژه‌ها و عبارات گفته‌شده را در زمان واقعی گفتار نمایش بده. راست‌به‌چپ و شکل‌دهی صحیح فارسی، اندازهٔ خوانا، محدودهٔ امن موبایل و کنتراست را کنترل کن. متن را در لایه‌ای قرار بده که آواتار و لب‌خوانی را نپوشاند.
 6. **کاور:** با قانون ثابت بالا یک کاور مستقل بساز؛ رنگ درخواستی کاربر تنها متغیر طراحی است. کاور را به‌جای فریم آغازین ویدیو استفاده نکن، مگر کاربر بخواهد.
-7. **کنترل نهایی:** ویدیو را کامل decode و چند فریم از آغاز، میانه و پایان را بررسی کن. مدت، ابعاد، نرخ فریم، سلامت صدای اصلی، حذف پس‌زمینه، خوانایی فارسی، همگامی متن/تصویر با دیالوگ و عدم وجود نریشن یا موسیقی افزوده را بسنج. مشخصات هدف فنی یا سقف حجم را فقط وقتی کاربر/مخزن برای این پروژه تعیین کرده رعایت کن؛ برای AVM عدد پیش‌فرض نساز.
+7. **کنترل نهایی:** ویدیو را کامل decode و چند فریم از آغاز، میانه و پایان را بررسی کن. مدت، ابعاد، نرخ فریم، سلامت صدای اصلی، حذف پس‌زمینه، خوانایی فارسی، همگامی متن/تصویر با دیالوگ و عدم وجود نریشن یا موسیقی افزوده را بسنج. مشخصات هدف فنی یا سقف حجم را فقط وقتی کاربر/مخزن برای این پروژه تعیین کرده رعایت کن؛ برای Avm عدد پیش‌فرض نساز.
 8. تحویل فقط پس از بررسی واقعی انجام شود. لینک Drive را فقط پس از موفقیت آپلود اعلام کن.
 
 ## موارد ممنوع
@@ -52,4 +52,4 @@ description: Produce presenter-led motion-graphics videos from the user's own ta
 
 ## درخواست کوتاه نمونه
 
-«این را با روش AVM بساز؛ ویدیوی آواتار را پیوست کردم. رنگ صحنه/متن: …؛ رنگ کاور: …»
+«این را با روش Avm بساز؛ ویدیوی آواتار را پیوست کردم. رنگ صحنه/متن: …؛ رنگ کاور: …»
