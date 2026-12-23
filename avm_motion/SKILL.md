@@ -1,55 +1,42 @@
 ---
 name: avm-motion
-description: Produce presenter-led motion-graphics videos from the user's own talking-avatar video. Remove its background, retain the original avatar and dialogue, and compose Lemo-generated visuals and synchronized text in the remaining scene area. No generated narration or music. Activate only when the user explicitly requests Avm or this method.
+description: Produce presenter-led motion graphics from the user's own talking-avatar video. Remove its background, retain original dialogue, and compose Lemo-generated visuals and synchronized text in the remaining scene. No generated narration or music. Activate only when explicitly requested.
 ---
 
-# مهارت Avm — Avatar Video Motion
+# Avm — Avatar Video Motion
 
-## نام و انتخاب روش
+## Purpose and method boundary
 
-**Avm** مخفف **Avatar Video Motion** است: موشن‌گرافی بر پایهٔ ویدیوی آواتارِ خود کاربر.
+Avm means **Avatar Video Motion**. It is the user's presenter-led method: the user's own talking avatar is the narrator, while original motion graphics, imagery, and text appear in the remaining slide area, like a teacher speaking in front of a live visual board. Keep Avm separate from Pvm, Lvm, Shvm, and Svm. Activate only when explicitly requested; do not infer it from a generic video request.
 
-این روش مستقل از روش اصلی، لِمو، Shorts و Svm است. فقط وقتی کاربر صریحاً «Avm»، «روش Avm»، یا «موشن‌گرافی با ویدیوی من/آواتار من» را انتخاب می‌کند فعالش کن. دستور تازه و مشخص کاربر بر تنظیمات پروژه‌های قبلی مقدم است. اندازه، مدت، پالت رنگ، متن یا قانون یک روش دیگر را خودکار به Avm منتقل نکن.
+## Non-negotiable rules
 
-## تعریف و قواعد غیرقابل‌تغییر
+- Use the user's supplied video as the source of the presenter and dialogue. Preserve the avatar's identity, visible speech, and original audio. Never replace the presenter with a generated character or replace/dub the speech.
+- Remove or key the original video background, then composite the retained presenter over a newly designed Lemo-style scene. The background graphics must occupy the usable space around/behind the presenter and must not cover the face, mouth, body, or readable gestures.
+- Build original illustrations and visible motion that support the actual dialogue. Reveal the exact spoken words or phrases in the remaining scene area, synchronized to the source audio. Use measured timing or carefully checked listening; do not call estimates exact.
+- **Do not generate or add voice-over, TTS, narration, dubbing, music, or a soundtrack.** Preserve source audio unchanged unless the user explicitly authorizes another audio edit.
+- Ask the user for scene/text colors and a cover color for each project. Do not reuse colors from a previous project. Maintain contrast and phone readability.
 
-- **ویدیوی کاربر منبع اصلی اجرا و صداست.** آواتار/گویندهٔ داخل آن باید در ویدیو بماند؛ او را با گویندهٔ تولیدی، شخصیت ساختگی یا صدای دیگر جایگزین نکن.
-- پس‌زمینهٔ اصلی ویدیوی ورودی را حذف یا شفاف‌سازی کن و آواتار را روی صحنهٔ موشن‌گرافیکیِ ساخته‌شده با روش لِمو بنشان. صحنه باید حس معلمی را بدهد که پشت سرش تخته‌ای زنده دارد.
-- در فضای قابل‌استفادهٔ صحنه، کنار یا پشت آواتار، تصویرسازی‌ها و موشن‌گرافیک‌های مرتبط با موضوع را بساز. عناصر بصری باید با دیالوگ هماهنگ شوند و چهره، دهان، بدن یا فضای خوانای آواتار را نپوشانند.
-- متن روی تصویر باید از دیالوگ واقعی بیاید و با همان گفتار، واژه/عبارت‌به‌عبارت یا جمله‌به‌جمله ظاهر شود. زمان‌بندی را از صوت واقعی استخراج یا با شنیدن/بررسی فریم‌ها تطبیق بده؛ زمان‌بندی مساوی و حدسی را هم‌زمانی دقیق معرفی نکن.
-- **صدای اصلی ویدیوی کاربر حفظ می‌شود.** صدای تازه، TTS، نریشن جداگانه، دوبله یا موسیقی تولید و اضافه نکن. متن گفتار را بازنویسی نکن و برای جا دادن در مدت ویدیو سرعت صدا را تغییر نده. هر تغییر صوتی دیگر فقط با درخواست صریح کاربر مجاز است.
-- رنگ صحنه و رنگ متن را برای هر پروژه از کاربر بگیر. رنگ‌های پروژه‌های قبلی را منتقل نکن. اگر رنگ لازم برای خوانایی مشخص نیست، یک سؤال کوتاه بپرس؛ کنتراست را حفظ کن.
-- **کاور از قانون ثابت کاور پیروی می‌کند.** کاربر فقط رنگ کاور را انتخاب می‌کند؛ دیگر ابعاد و ترکیب‌بندی را دوباره نپرس. قالب: عمودی ۹:۱۶؛ عنوان بالای کارت؛ کارت تصویر افقیِ مستطیلی با نسبت دقیق ۱۶:۹ در مرکز (نه دایره‌ای)؛ CTA در کپسول جداگانه زیر کارت؛ امضای برند در پایین. فقط رنگ زمینه/پالت کاور با انتخاب کاربر عوض می‌شود و چیدمان ثابت می‌ماند. متن عنوان را دقیقاً مطابق درخواست نگه‌دار.
+## Inputs
 
-## ورودی‌های لازم
+Required: the user's presenter video. Also establish the topic if it is not clear from the clip, scene/text colors, and cover color. If the video is missing, ask the user to upload it and do not start rendering. If speech is unclear or exact word timing cannot be established with available tools, explain the limitation and request a transcript or timing help; never invent dialogue.
 
-1. فایل ویدیوی خود کاربر که آواتار/گوینده و دیالوگ را دارد.
-2. موضوع یا هدف ویدیو (اگر از دیالوگ روشن نیست).
-3. رنگ صحنه و متن.
-4. رنگ کاور.
+## Production workflow
 
-اگر کاربر هنوز ویدیو را نداده، از او بخواه فایل را بارگذاری کند و رندر را شروع نکن. اگر دیالوگ نامفهوم است یا ASR/تطبیق زمانی در محیط در دسترس نیست، محدودیت را بگو و متن/زمان‌بندی لازم را از کاربر بخواه؛ دیالوگ یا هم‌زمانی را حدس نزن.
+1. Inspect the actual video: duration, frame size, frame rate, audio, presenter framing, speech clarity, and background. A login page, broken link, or still image is not a video source.
+2. Transcribe the source dialogue and build a timestamped plan: spoken phrase, exact on-screen text, visual action, presenter placement, motion, and transition. Preserve the wording and message. Ask only for essential missing information.
+3. Test background removal on representative frames. Inspect hair/body edges and motion for halos, holes, flicker, or damage to the presenter. If clean separation is not possible, disclose it and ask how to proceed.
+4. Design a board-like animated scene using the user's chosen colors. Keep presenter scale, position, and lip-sync stable; adapt composition to the real source framing instead of assuming a fixed corner. Coordinate each visual and text reveal with the corresponding spoken section.
+5. Use correct requested-language shaping (including RTL when needed), strong contrast, safe mobile margins, and legible type. Avoid covering the presenter or essential imagery.
+6. Make the cover separately; do not use it as an opening frame unless asked.
+7. Fully decode and inspect the finished file at the beginning, middle, end, and scene changes. Verify duration, dimensions, frame rate, source audio, background removal, readability, synchronization, and absence of added voice/music. Report only checks actually completed.
 
-## روند تولید
+## Fixed cover law
 
-1. **بررسی ورودی:** فایل واقعی را باز کن؛ مدت، ابعاد، نرخ فریم، قاب‌بندی آواتار، وضوح گفتار و پس‌زمینه را بررسی کن. صفحهٔ ورود، لینک شکسته یا تصویر ثابت را ویدیوی منبع فرض نکن.
-2. **طرح صحنه و گفتار:** دیالوگ منبع را به عبارت‌های قابل‌نمایش و بازه‌های زمانی متناظر تقسیم کن. برای هر بازه، تصویرسازی/موشن، متن دقیق، جای آواتار و گذار را مشخص کن. اگر ابهامِ محتوایی بر نتیجه اثر می‌گذارد، پیش از ساخت سؤال کن.
-3. **حذف پس‌زمینه:** پس‌زمینهٔ ویدیوی منبع را با روش مناسب جداسازی سوژه حذف کن. در نمونهٔ کوتاه، لبه‌های مو/بدن و آرتیفکت‌ها را بررسی کن؛ ماسک نباید به آواتار آسیب بزند یا هالهٔ پس‌زمینه باقی بگذارد. اگر حذف تمیز ممکن نیست، نتیجه را صادقانه اعلام کن و برای ادامه اجازه/ورودی جایگزین بگیر.
-4. **ساخت صحنهٔ لِمو:** پس‌زمینه و تصویرسازی‌ها را برای مفهوم دیالوگ بساز. حرکت‌ها و ظاهر/ورود تصویر و واژه باید به همان بخش گفتار متصل باشند. آواتار را در جای خوانا و ثابت نگه‌دار؛ ترکیب‌بندی را براساس قاب واقعی ویدیوی کاربر انتخاب کن، نه جای ثابت فرضی.
-5. **متن همگام:** فقط واژه‌ها و عبارات گفته‌شده را در زمان واقعی گفتار نمایش بده. راست‌به‌چپ و شکل‌دهی صحیح فارسی، اندازهٔ خوانا، محدودهٔ امن موبایل و کنتراست را کنترل کن. متن را در لایه‌ای قرار بده که آواتار و لب‌خوانی را نپوشاند.
-6. **کاور:** با قانون ثابت بالا یک کاور مستقل بساز؛ رنگ درخواستی کاربر تنها متغیر طراحی است. کاور را به‌جای فریم آغازین ویدیو استفاده نکن، مگر کاربر بخواهد.
-7. **کنترل نهایی:** ویدیو را کامل decode و چند فریم از آغاز، میانه و پایان را بررسی کن. مدت، ابعاد، نرخ فریم، سلامت صدای اصلی، حذف پس‌زمینه، خوانایی فارسی، همگامی متن/تصویر با دیالوگ و عدم وجود نریشن یا موسیقی افزوده را بسنج. مشخصات هدف فنی یا سقف حجم را فقط وقتی کاربر/مخزن برای این پروژه تعیین کرده رعایت کن؛ برای Avm عدد پیش‌فرض نساز.
-8. تحویل فقط پس از بررسی واقعی انجام شود. لینک Drive را فقط پس از موفقیت آپلود اعلام کن.
+Use the user's fixed portrait cover layout (1080x1920 when supported): the user supplies the cover color; keep the fixed hierarchy of headline above a centered, horizontal rectangular image card at exact 16:9, a separate capsule CTA below, and the brand signature at the bottom. Keep text off the image card. Change only the color requested by the user, not the layout. Make the cover a separate file.
 
-## موارد ممنوع
+## Delivery and limits
 
-- تولید یا جایگزینی گفتار، نریشن، دوبله یا موسیقی.
-- تغییر جمله‌های گفته‌شده، ساختن دیالوگ، ادعای همگامی دقیق بدون کنترل واقعی.
-- پوشاندن یا حذف آواتار کاربر، یا استفاده از آواتار/تصویر کاربر خارج از همین کار.
-- تحمیل رنگ، مدت، نسبت تصویر، پالت، تعداد نما یا رزولوشنِ پروژه‌های روش‌های دیگر.
-- ساخت خروجی کامل پیش از دریافت ویدیوی منبع.
-- ادعای حذف پس‌زمینه، رندر، اعتبارسنجی یا بارگذاری که واقعاً انجام نشده باشد.
+Do not assume a default duration, resolution, frame rate, file-size limit, or voice ID for Avm. Follow the source video and the user's explicit brief. Deliver only after the real render and checks succeed. Upload requested deliverables to Drive only if access is available and verify the upload before sharing links.
 
-## درخواست کوتاه نمونه
-
-«این را با روش Avm بساز؛ ویدیوی آواتار را پیوست کردم. رنگ صحنه/متن: …؛ رنگ کاور: …»
+Never claim successful keying, rendering, synchronization, validation, or upload without evidence. Do not silently switch to another content method or use generated audio/music.
